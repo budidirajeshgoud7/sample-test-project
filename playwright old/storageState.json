@@ -1,0 +1,758 @@
+{
+  "cookies": [
+    {
+      "name": "X-AB",
+      "value": "735bc5705bd3466485fa0f0b29ec79fe",
+      "domain": "sc-static.net",
+      "path": "/scevent.min.js",
+      "expires": 1756883112.832954,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "__cf_bm",
+      "value": "TLilUGCGa3p3YT7UHwliRNAm29Vv6lHhrQI.eADaMcc-1756796710-1.0.1.1-28d4.CiezKVtz_Ccgk4NxtB0LGLT0Ee2ZtMeHbdo47YTm04gJXP8Hw8FuEHwmXgAR6edXyKbpn7GrDAwh7mXa0NkZ6Tw90Gjs2hqojVwIno",
+      "domain": ".curology.com",
+      "path": "/",
+      "expires": 1756798510.244464,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "__cf_bm",
+      "value": "LelwaFalvbfz8LhdvllrnAIYmjgc2VulfyNjLYKJbak-1756796710-1.0.1.1-_jbqMXo545JcKG8JZIjBr4vSCAwldopn5zn2UrxHeC8egPoMl9napICgaGjaUV.MDZFjV2XUlbfVqmjxQq._5hRfW2T9mO_Tc7gEfHW_sFY",
+      "domain": ".bigcommerce.com",
+      "path": "/",
+      "expires": 1756798510.360086,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "osano_consentmanager_uuid",
+      "value": "8029d7cf-6094-4cf5-9204-205c11dc9f6f",
+      "domain": ".curology.com",
+      "path": "/",
+      "expires": 1788332713.195127,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "osano_consentmanager",
+      "value": "7uMTDJ5BhM0Y2VZiX60U6PxyASVJ_V44Rmf3pbHvBu3Tkgy6oKrRtJ9KMXsWMxG4DMXfc-qxs48C28-JRgDEWuD9Tb-mI-8DKzX75eVsbG14nN5hSlUZQKqS8ic_c1WBk2dQxMJkN_-1eT-pCZeeH3f2L_U3_QZmazQmq3QJqj06jzj2cCy4X871iEkq0UeSSlM1fSvAXsYCx1Z2o1CURHauLnNTjJtjzWA9lMcikSv-U9BsDMocuXhibFIhWoopUB_uden5cpj32oxkFR1UVZmbkU7bEB8mcwNnnMiK6VQ9nvc6A0T2ZJF97tPE69Ccd56akd_FP0A=",
+      "domain": ".curology.com",
+      "path": "/",
+      "expires": 1788332713.195289,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "curologyUuid",
+      "value": "e12c0510-7a45-46dc-a971-770dd40e5f28",
+      "domain": ".curology.com",
+      "path": "/",
+      "expires": 1791356713.117619,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "landingPageUrl",
+      "value": "https://curology.com/",
+      "domain": ".curology.com",
+      "path": "/",
+      "expires": 1764572711,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ldUuid",
+      "value": "e12c0510-7a45-46dc-a971-770dd40e5f28",
+      "domain": ".curology.com",
+      "path": "/",
+      "expires": 1790924711,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "pt",
+      "value": "v2:bfed8588f5bc09ca164d6bd71d5d8ad437f068337e3dbc3b4531e3d29f2b620a|543ee26373b24951796e34e254a3f69f56f72449880cfe9ce3de57032e6b2b44",
+      "domain": ".ispot.tv",
+      "path": "/",
+      "expires": 1791356712.191497,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_dd_s",
+      "value": "rum=0&expire=1756797612280&logs=1&id=84836b13-cc02-4f81-a84c-417cee69bf2c&created=1756796711241",
+      "domain": "curology.com",
+      "path": "/",
+      "expires": 1756797612,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Strict"
+    },
+    {
+      "name": "_axwrt",
+      "value": "2a391871-bb81-4163-bd10-813bc86ca100",
+      "domain": ".curology.com",
+      "path": "/",
+      "expires": 1788332712,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_gid",
+      "value": "GA1.2.337455105.1756796712",
+      "domain": ".curology.com",
+      "path": "/",
+      "expires": 1756883117,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "TDID",
+      "value": "d6cf0d29-52fc-4829-8fe8-5e1189b7e513",
+      "domain": ".adsrvr.org",
+      "path": "/",
+      "expires": 1788332716.413603,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "AMP_MKTG_c42c139ef5",
+      "value": "JTdCJTdE",
+      "domain": ".curology.com",
+      "path": "/",
+      "expires": 1788332712,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "A3",
+      "value": "d=AQABBCiXtmgCEOK3d8UFqvtkJ-o7YNOUUsAFEgEBAQHot2jAaFkeyyMA_eMCAA&S=AQAAAqQ_1zcKHUbUPeZg9FXs_IY",
+      "domain": ".yahoo.com",
+      "path": "/",
+      "expires": 1788354313.794992,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_ttp",
+      "value": "328KMfE6wVsU9c8O5ODzAAF7I5b",
+      "domain": ".tiktok.com",
+      "path": "/",
+      "expires": 1790492713.675841,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_fbp",
+      "value": "fb.1.1756796712931.213883726112004199",
+      "domain": ".curology.com",
+      "path": "/",
+      "expires": 1764572716,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_dc_gtm_UA-44686096-1",
+      "value": "1",
+      "domain": ".curology.com",
+      "path": "/",
+      "expires": 1756796772,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "TapAd_TS",
+      "value": "1756796713099",
+      "domain": ".tapad.com",
+      "path": "/",
+      "expires": 1761980716.778048,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "TapAd_DID",
+      "value": "b3a1278b-e19c-4149-9b18-d1412213a630",
+      "domain": ".tapad.com",
+      "path": "/",
+      "expires": 1761980716.778131,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "TapAd_3WAY_SYNCS",
+      "value": "",
+      "domain": ".tapad.com",
+      "path": "/",
+      "expires": 1761980716.778161,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "offer",
+      "value": "39",
+      "domain": ".curology.com",
+      "path": "/",
+      "expires": 1791356713.117484,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "offerSource",
+      "value": "eyJpdiI6Ikd1Y2pDMFA4UndDTG1WY0ZqaFVBdEE9PSIsInZhbHVlIjoiTDNDcklBbnYrUTM2QlRSS0V5c2wrNmZkUkJOZENmWEtKWUoxSU04ODNmMTAwamw4YTJVNk1lOHBSSDJmclN2bSIsIm1hYyI6IjAzOWUxODM0YmI1MmM2Y2ZiZjhiZTQ5NGY4ZWRhNzUwYWM1ZmIyODNhZWEwNGEzOWM0NzU1YmMzNmRhZmQ2NDIiLCJ0YWciOiIifQ%3D%3D",
+      "domain": ".curology.com",
+      "path": "/",
+      "expires": 1791356713.117552,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "amp_device_id",
+      "value": "f8778581-289d-4c42-b520-8522bfa103c7",
+      "domain": ".curology.com",
+      "path": "/",
+      "expires": 1757401516.689293,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "nextSessionId",
+      "value": "a10719c0-c373-4e8b-a240-dff545c14d7c",
+      "domain": "app.curology.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "MUID",
+      "value": "16E9EDC8582369CF0E5CFB93594168C6",
+      "domain": ".bing.com",
+      "path": "/",
+      "expires": 1790492714.246042,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MR",
+      "value": "0",
+      "domain": ".bat.bing.com",
+      "path": "/",
+      "expires": 1757401514.246107,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_scid",
+      "value": "-9Znx4o--OE9OVLm0Q0sJAXrI0iQqrVl",
+      "domain": ".curology.com",
+      "path": "/",
+      "expires": 1790983411,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_scid_r",
+      "value": "-9Znx4o--OE9OVLm0Q0sJAXrI0iQqrVl",
+      "domain": ".curology.com",
+      "path": "/",
+      "expires": 1790983411,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga",
+      "value": "GA1.2.597784887.1756796712",
+      "domain": ".curology.com",
+      "path": "/",
+      "expires": 1791356717.043937,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_cs_c",
+      "value": "0",
+      "domain": "app.curology.com",
+      "path": "/",
+      "expires": 1790960713,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "dicbo_id",
+      "value": "%7B%22dicbo_fetch%22%3A1756796714149%7D",
+      "domain": "app.curology.com",
+      "path": "/",
+      "expires": 1756797014,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_tt_enable_cookie",
+      "value": "1",
+      "domain": ".curology.com",
+      "path": "/",
+      "expires": 1790492714,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ttp",
+      "value": "01K44KWZ88BSFXZ71BYRCKZNVC_.tt.1",
+      "domain": ".curology.com",
+      "path": "/",
+      "expires": 1790492714,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ar_debug",
+      "value": "1",
+      "domain": ".pinterest.com",
+      "path": "/",
+      "expires": 1788332714.570148,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_pin_unauth",
+      "value": "dWlkPU5XRXlORE5tTURVdFpEWmlNQzAwWldJMUxXRXpNbUl0Wm1NeVkyVmhObVUzTm1Feg",
+      "domain": ".app.curology.com",
+      "path": "/",
+      "expires": 1788332714,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_pinterest_ct_ua",
+      "value": "TWc9PSZDbnZWdnFwVFNLNWk1NjNHZU1xdnNoZWZpSkhXTmlHRHZtUStXSklIK1BneHU4TzJLdS9OUUVYSW9GRndOMjlSY2ZUb0xTaUV4bGxxaWIya1R4aWEzTzBVYllxUjA3Q3pKcENDOXh1emlKQT0mNk9WdlZGMVRnLzdncTN3SWhlT3lvZ2xZbVVFPQ==",
+      "domain": ".ct.pinterest.com",
+      "path": "/",
+      "expires": 1788332714.570343,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_ScCbts",
+      "value": "%5B%5D",
+      "domain": ".curology.com",
+      "path": "/",
+      "expires": 1757401516,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "tuuid",
+      "value": "b8362b2b-7d5b-495c-8229-9a7efc742bfc",
+      "domain": ".bidswitch.net",
+      "path": "/",
+      "expires": 1788332716.372347,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "c",
+      "value": "1756796716",
+      "domain": ".bidswitch.net",
+      "path": "/",
+      "expires": 1788332716.249633,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "tuuid_lu",
+      "value": "1756796716",
+      "domain": ".bidswitch.net",
+      "path": "/",
+      "expires": 1788332716.372514,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "TDCPM",
+      "value": "CAESFwoIYXBwbmV4dXMSCwiahJyAo_60PhAFEhUKBmdvb2dsZRILCJ6qnICj_rQ-EAUSFgoHcnViaWNvbhILCNLRnICj_rQ-EAUSFwoIcHVibWF0aWMSCwish5yeo_60PhAFEhgKCWJpZHN3aXRjaBILCOi3nJ6j_rQ-EAUSFQoGY2FzYWxlEgsImOScnqP-tD4QBRgFIAEoBjILCJbVnsu5_rQ-EAVCDyINCAESCQoFdGllcjMQAVoHZDl3OHU1ZWAB",
+      "domain": ".adsrvr.org",
+      "path": "/",
+      "expires": 1788332716.413707,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "sc_at",
+      "value": "v2|H4sIAAAAAAAAAE3GyxHAIAgFwIqYkfB5km4kgSos3qt7Wuvm6lUkXkKqaZSCpEfnxC/4ItZmHS/DHOFg31fHAfkniFdAAAAA",
+      "domain": ".snapchat.com",
+      "path": "/",
+      "expires": 1790492716.874913,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "XSRF-TOKEN",
+      "value": "eyJpdiI6IkU4bzRheE14WjV2K0pOY1YrY2UvSEE9PSIsInZhbHVlIjoidTdpV0lPb1dIOUVNOU1uQkhWR0RCSURnaUgyOXYwTUNwOEl1NENneVpVQVVrUi9CcjdhTEhGU1VsZ2JJczZHbmt5eTIvdGs5aGw5Ky9aczVUZ0dYSVQwRGVObEZXYjZjYVdGaERYYjgwWEpSZExIaXJsazlxUXlRWWw3cGNXYzQiLCJtYWMiOiIzNWRlODhkYTgxNWM1YzQ3NTNhM2ZhNjU3OTdlN2I0ZjQyMGYzNTRkODRlN2ViOTRhMGFjNjFlMmE4ZDU3NmYzIiwidGFnIjoiIn0%3D",
+      "domain": "app.curology.com",
+      "path": "/",
+      "expires": 1757401516.68898,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "curology_user_session",
+      "value": "eyJpdiI6IkVCbk9ySmFONmo4TUxVdXYwRkdtN3c9PSIsInZhbHVlIjoiTzRicmY3M2MybUxvVHJvVmltZzNISmxaanhNK09yNUtIVEt3K0FJakhnRVEvbGUvTWt5dVRBMU9PL2QxWEFXd3hOd25VcnJpNmJGVE93aGJPaG11ODEvREZ1L1o2dU9uVHB3ZDg3NVJrY2R2NXllb25GZ3VYd2FaazBEMTIwM0siLCJtYWMiOiJiMDNkYzY2M2JkOGFkOWMwMTlkYmMwM2IzMGUwNzk2Y2Q3ODkyNzJlOGU0NGFhYjUxMzVhNjQ4NmI3YzIwYTBkIiwidGFnIjoiIn0%3D",
+      "domain": "app.curology.com",
+      "path": "/",
+      "expires": 1757401516.689188,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_cs_id",
+      "value": "da1f7b33-c97b-a95e-97d5-f87e61f16907.1756796713.1.1756796716.1756796713.1.1789960713974.0.x",
+      "domain": "app.curology.com",
+      "path": "/",
+      "expires": 1789960713,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_cs_s",
+      "value": "2.0.U.9.1756798516718",
+      "domain": "app.curology.com",
+      "path": "/",
+      "expires": 1756798516,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_sctr",
+      "value": "1%7C1756751400000",
+      "domain": ".curology.com",
+      "path": "/",
+      "expires": 1790983414,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ttcsid",
+      "value": "1756796714254::8yli4bckgbiNXnWMMXXf.1.1756796716983",
+      "domain": ".curology.com",
+      "path": "/",
+      "expires": 1790492716,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ax_visitor",
+      "value": "%7B%22firstVisitTs%22%3A1756796712356%2C%22lastVisitTs%22%3Anull%2C%22currentVisitStartTs%22%3A1756796712356%2C%22ts%22%3A1756796716997%2C%22visitCount%22%3A1%7D",
+      "domain": ".curology.com",
+      "path": "/",
+      "expires": 1788332716,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga_KH98R1CYXB",
+      "value": "GS2.1.s1756796712$o1$g1$t1756796717$j55$l0$h0",
+      "domain": ".curology.com",
+      "path": "/",
+      "expires": 1791356717.059134,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_gcl_au",
+      "value": "1.1.963776254.1756796712.829627900.1756796715.1756796717",
+      "domain": ".curology.com",
+      "path": "/",
+      "expires": 1764572712,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ttcsid_C315E4FG09FEUI8I5NM0",
+      "value": "1756796714252::wCdyq5zviN4m_7vWzfVg.1.1756796717074",
+      "domain": ".curology.com",
+      "path": "/",
+      "expires": 1790492717,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_uetsid",
+      "value": "2bc270d087cb11f0b0ce45aeebc35607|mwuqkh|2|fyz|0|2071",
+      "domain": ".curology.com",
+      "path": "/",
+      "expires": 1756883117,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_uetvid",
+      "value": "2bc2c72087cb11f09b06717b7f8459b8|bom6uy|1756796714866|1|1|bat.bing.com/p/insights/c/f",
+      "domain": ".curology.com",
+      "path": "/",
+      "expires": 1790492717,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "AMP_c42c139ef5",
+      "value": "JTdCJTIyZGV2aWNlSWQlMjIlM0ElMjJmODc3ODU4MS0yODlkLTRjNDItYjUyMC04NTIyYmZhMTAzYzclMjIlMkMlMjJ1c2VySWQlMjIlM0ElMjIlMjIlMkMlMjJzZXNzaW9uSWQlMjIlM0ExNzU2Nzk2NzEyNTUzJTJDJTIyb3B0T3V0JTIyJTNBZmFsc2UlMkMlMjJsYXN0RXZlbnRUaW1lJTIyJTNBMTc1Njc5NjcxNzA5MyUyQyUyMmxhc3RFdmVudElkJTIyJTNBMjUlN0Q=",
+      "domain": ".curology.com",
+      "path": "/",
+      "expires": 1788332717,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://app.curology.com",
+      "localStorage": [
+        {
+          "name": "u_sclid",
+          "value": "g7npnw4pnVmroLVFF1O27oXNpRAUlVrd-9Znx4o--OE9OVLm0Q0sJAXrI0iQqrVl"
+        },
+        {
+          "name": "ld:638fa0eba9ce1611e2ad2623:$diagnostics",
+          "value": "{\"dataSinceDate\":1756796715630,\"droppedEvents\":0,\"eventsInLastBatch\":0,\"streamInits\":[]}"
+        },
+        {
+          "name": "osano_consentmanager_tattles-cookie",
+          "value": "[]"
+        },
+        {
+          "name": "AMP_unsent_c42c139ef5",
+          "value": "[{\"user_id\":\"\",\"device_id\":\"f8778581-289d-4c42-b520-8522bfa103c7\",\"session_id\":1756796712553,\"time\":1756796716761,\"platform\":\"Web\",\"language\":\"en-US\",\"ip\":\"$remote\",\"insert_id\":\"fdd26e42-ee95-40f6-a2ff-55b0c9a7790a\",\"event_type\":\"Loaded a Page\",\"event_properties\":{\"path\":\"/auth/login/email\",\"referrer\":\"https://curology.com/\",\"search\":\"\",\"url\":\"https://app.curology.com/auth/login/email\",\"host\":\"app.curology.com\",\"name\":\"Log in - Email\"},\"event_id\":21,\"library\":\"amplitude-ts/2.3.7\",\"user_agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\"},{\"user_id\":\"\",\"device_id\":\"f8778581-289d-4c42-b520-8522bfa103c7\",\"session_id\":1756796712553,\"time\":1756796717027,\"platform\":\"Web\",\"language\":\"en-US\",\"ip\":\"$remote\",\"insert_id\":\"4e9c3cbc-6abc-463d-9978-8618ed3a3e95\",\"event_type\":\"[Amplitude] Form Started\",\"event_properties\":{\"[Amplitude] Form ID\":\"\",\"[Amplitude] Form Name\":\"\",\"[Amplitude] Form Destination\":\"https://app.curology.com/auth/login/email\"},\"event_id\":22,\"library\":\"amplitude-ts/2.3.7\",\"user_agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\"},{\"user_id\":\"\",\"device_id\":\"f8778581-289d-4c42-b520-8522bfa103c7\",\"session_id\":1756796712553,\"time\":1756796717077,\"platform\":\"Web\",\"language\":\"en-US\",\"ip\":\"$remote\",\"insert_id\":\"b70a11d0-ba91-4740-8ec3-bcf19dbbb4e0\",\"event_type\":\"[Amplitude] Form Submitted\",\"event_properties\":{\"[Amplitude] Form ID\":\"\",\"[Amplitude] Form Name\":\"\",\"[Amplitude] Form Destination\":\"https://app.curology.com/auth/login/email\"},\"event_id\":23,\"library\":\"amplitude-ts/2.3.7\",\"user_agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\"},{\"user_id\":\"\",\"device_id\":\"f8778581-289d-4c42-b520-8522bfa103c7\",\"session_id\":1756796712553,\"time\":1756796717089,\"platform\":\"Web\",\"language\":\"en-US\",\"ip\":\"$remote\",\"insert_id\":\"6d6bd393-bc30-4f21-9941-f2683f9ee7b1\",\"event_type\":\"Login Attempt\",\"event_properties\":{},\"event_id\":24,\"library\":\"amplitude-ts/2.3.7\",\"user_agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\"},{\"user_id\":\"\",\"device_id\":\"f8778581-289d-4c42-b520-8522bfa103c7\",\"session_id\":1756796712553,\"time\":1756796717093,\"platform\":\"Web\",\"language\":\"en-US\",\"ip\":\"$remote\",\"insert_id\":\"d8d45f41-1bf8-4c43-9f73-eef058cedcd9\",\"event_type\":\"form_submit\",\"event_properties\":{},\"event_id\":25,\"library\":\"amplitude-ts/2.3.7\",\"user_agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\"}]"
+        },
+        {
+          "name": "_uetvid_exp",
+          "value": "Sun, 27 Sep 2026 07:05:17 GMT"
+        },
+        {
+          "name": "topicsLastReferenceTime",
+          "value": "1756796716731"
+        },
+        {
+          "name": "_applovin_pixel_version",
+          "value": "a/1.5.7"
+        },
+        {
+          "name": "osano_consentmanager_tattles-iframe",
+          "value": "[]"
+        },
+        {
+          "name": "_gcl_ls",
+          "value": "{\"schema\":\"gcl\",\"version\":1,\"gcl_ctr\":{\"value\":{\"value\":2,\"creationTimeMs\":1756796714123},\"expires\":1764572714123}}"
+        },
+        {
+          "name": "__rmid",
+          "value": "88fb95ef-218a-4953-bc39-89ced54dea68:1764572713490"
+        },
+        {
+          "name": "_uetsid",
+          "value": "2bc270d087cb11f0b0ce45aeebc35607|mwuqkh|2|fyz|0|2071"
+        },
+        {
+          "name": "__rmco",
+          "value": "{\"channelIds\":{\"attr_sid\":\"124579\",\"aff_mid\":\"47975\"},\"scope\":\"\",\"version\":\"2\",\"productConsents\":{\"ranTrkInt\":true,\"ranTrkExt\":true,\"ranAut\":true,\"ranCGE\":true,\"rtbRet\":true,\"rtbPro\":true,\"cadTrk\":true,\"dspTrk\":true},\"execStatus\":1,\"consentSought\":false,\"sourceDomain\":\"app.curology.com\",\"rmPurposeConsents\":[],\"rmVendorConsents\":[],\"id\":\"5f0a5b84-385f-40c1-b1e5-ff943f537c41\",\"scnt\":0,\"maxAge\":1756798513488}"
+        },
+        {
+          "name": "u_sclid_r",
+          "value": "g7npnw4pnVmroLVFF1O27oXNpRAUlVrd-9Znx4o--OE9OVLm0Q0sJAXrI0iQqrVl"
+        },
+        {
+          "name": "lastExternalReferrerTime",
+          "value": "1756796714276"
+        },
+        {
+          "name": "osano_consentmanager_uuid",
+          "value": "8029d7cf-6094-4cf5-9204-205c11dc9f6f"
+        },
+        {
+          "name": "_uetsid_exp",
+          "value": "Wed, 03 Sep 2025 07:05:17 GMT"
+        },
+        {
+          "name": "_uetvid",
+          "value": "2bc2c72087cb11f09b06717b7f8459b8|bom6uy|1756796714866|1|1|bat.bing.com/p/insights/c/f"
+        },
+        {
+          "name": "lastExternalReferrer",
+          "value": "other"
+        },
+        {
+          "name": "osano_consentmanager_tattles-script",
+          "value": "[]"
+        },
+        {
+          "name": "osano_consentmanager",
+          "value": "7uMTDJ5BhM0Y2VZiX60U6PxyASVJ_V44Rmf3pbHvBu3Tkgy6oKrRtJ9KMXsWMxG4DMXfc-qxs48C28-JRgDEWuD9Tb-mI-8DKzX75eVsbG14nN5hSlUZQKqS8ic_c1WBk2dQxMJkN_-1eT-pCZeeH3f2L_U3_QZmazQmq3QJqj06jzj2cCy4X871iEkq0UeSSlM1fSvAXsYCx1Z2o1CURHauLnNTjJtjzWA9lMcikSv-U9BsDMocuXhibFIhWoopUB_uden5cpj32oxkFR1UVZmbkU7bEB8mcwNnnMiK6VQ9nvc6A0T2ZJF97tPE69Ccd56akd_FP0A="
+        }
+      ]
+    },
+    {
+      "origin": "https://curology.com",
+      "localStorage": [
+        {
+          "name": "ld:638fa0eba9ce1611e2ad2623:$diagnostics",
+          "value": "{\"dataSinceDate\":1756796711555,\"droppedEvents\":0,\"eventsInLastBatch\":0,\"streamInits\":[]}"
+        },
+        {
+          "name": "AMP_unsent_c42c139ef5",
+          "value": "[{\"user_id\":\"\",\"device_id\":\"0b081cee-6d31-4628-a19a-063aa9684b1e\",\"session_id\":1756796712553,\"time\":1756796712553,\"platform\":\"Web\",\"language\":\"en-US\",\"ip\":\"$remote\",\"insert_id\":\"a7f09aae-c825-4c66-bb73-a9b8ac257c0b\",\"event_type\":\"session_start\",\"event_id\":1,\"library\":\"amplitude-ts/2.3.7\",\"user_agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\",\"user_properties\":{\"$setOnce\":{\"initial_utm_campaign\":\"EMPTY\",\"initial_utm_content\":\"EMPTY\",\"initial_utm_id\":\"EMPTY\",\"initial_utm_medium\":\"EMPTY\",\"initial_utm_source\":\"EMPTY\",\"initial_utm_term\":\"EMPTY\",\"initial_referrer\":\"EMPTY\",\"initial_referring_domain\":\"EMPTY\",\"initial_dclid\":\"EMPTY\",\"initial_gbraid\":\"EMPTY\",\"initial_gclid\":\"EMPTY\",\"initial_fbclid\":\"EMPTY\",\"initial_ko_click_id\":\"EMPTY\",\"initial_li_fat_id\":\"EMPTY\",\"initial_msclkid\":\"EMPTY\",\"initial_rtd_cid\":\"EMPTY\",\"initial_ttclid\":\"EMPTY\",\"initial_twclid\":\"EMPTY\",\"initial_wbraid\":\"EMPTY\"},\"$unset\":{\"utm_campaign\":\"-\",\"utm_content\":\"-\",\"utm_id\":\"-\",\"utm_medium\":\"-\",\"utm_source\":\"-\",\"utm_term\":\"-\",\"referrer\":\"-\",\"referring_domain\":\"-\",\"dclid\":\"-\",\"gbraid\":\"-\",\"gclid\":\"-\",\"fbclid\":\"-\",\"ko_click_id\":\"-\",\"li_fat_id\":\"-\",\"msclkid\":\"-\",\"rtd_cid\":\"-\",\"ttclid\":\"-\",\"twclid\":\"-\",\"wbraid\":\"-\"}}},{\"user_id\":\"\",\"device_id\":\"0b081cee-6d31-4628-a19a-063aa9684b1e\",\"session_id\":1756796712553,\"time\":1756796712643,\"platform\":\"Web\",\"language\":\"en-US\",\"ip\":\"$remote\",\"insert_id\":\"d9c5a1c6-c312-4ddf-8731-24cd6698d4de\",\"event_type\":\"Unique First Visit\",\"event_id\":3,\"library\":\"amplitude-ts/2.3.7\",\"user_agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\"},{\"user_id\":\"\",\"device_id\":\"0b081cee-6d31-4628-a19a-063aa9684b1e\",\"session_id\":1756796712553,\"time\":1756796712649,\"platform\":\"Web\",\"language\":\"en-US\",\"ip\":\"$remote\",\"insert_id\":\"6a38fb55-d06f-46fe-b04f-4e1a4b5ecc16\",\"event_type\":\"Loaded a Page\",\"event_properties\":{\"path\":\"/\",\"referrer\":\"\",\"search\":\"\",\"url\":\"https://curology.com/\",\"host\":\"curology.com\",\"userAgent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\",\"immediate_referrer\":\"\"},\"event_id\":4,\"library\":\"amplitude-ts/2.3.7\",\"user_agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\"},{\"user_id\":\"\",\"device_id\":\"0b081cee-6d31-4628-a19a-063aa9684b1e\",\"session_id\":1756796712553,\"time\":1756796712652,\"platform\":\"Web\",\"language\":\"en-US\",\"ip\":\"$remote\",\"insert_id\":\"a65a8fb1-ac02-4d76-8747-a088dc3c1cb8\",\"event_type\":\"Module Viewed\",\"event_properties\":{\"path\":\"/\",\"module\":\"heroPop\",\"order\":0,\"position\":\"middle\"},\"event_id\":5,\"library\":\"amplitude-ts/2.3.7\",\"user_agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\"},{\"user_id\":\"\",\"device_id\":\"0b081cee-6d31-4628-a19a-063aa9684b1e\",\"session_id\":1756796712553,\"time\":1756796712654,\"platform\":\"Web\",\"language\":\"en-US\",\"ip\":\"$remote\",\"insert_id\":\"358d27ec-9f7d-4482-8013-057a6dffc8f5\",\"event_type\":\"Module Viewed\",\"event_properties\":{\"path\":\"/\",\"module\":\"heroPop\",\"order\":0,\"position\":\"top\"},\"event_id\":6,\"library\":\"amplitude-ts/2.3.7\",\"user_agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\"},{\"user_id\":\"\",\"device_id\":\"0b081cee-6d31-4628-a19a-063aa9684b1e\",\"session_id\":1756796712553,\"time\":1756796712864,\"platform\":\"Web\",\"language\":\"en-US\",\"ip\":\"$remote\",\"insert_id\":\"44208872-f680-43f5-9875-dd5b76c5297f\",\"event_type\":\"Module Viewed\",\"event_properties\":{\"path\":\"/\",\"module\":\"splitContent\",\"order\":1,\"position\":\"top\"},\"event_id\":7,\"library\":\"amplitude-ts/2.3.7\",\"user_agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\"},{\"user_id\":\"\",\"device_id\":\"0b081cee-6d31-4628-a19a-063aa9684b1e\",\"session_id\":1756796712553,\"time\":1756796712874,\"platform\":\"Web\",\"language\":\"en-US\",\"ip\":\"$remote\",\"insert_id\":\"af702888-faef-4f5e-9926-e8edd115d73a\",\"event_type\":\"Login clicked\",\"event_properties\":{\"path\":\"/\",\"module\":\"nav\"},\"event_id\":8,\"library\":\"amplitude-ts/2.3.7\",\"user_agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\"},{\"user_id\":\"\",\"device_id\":\"0b081cee-6d31-4628-a19a-063aa9684b1e\",\"session_id\":1756796712553,\"time\":1756796712886,\"platform\":\"Web\",\"language\":\"en-US\",\"ip\":\"$remote\",\"insert_id\":\"3fa04ebf-8d79-4671-a8d1-733563472c0c\",\"event_type\":\"Flag Evaluated\",\"event_properties\":{\"flag\":\"curology-gift-with-purchase\",\"variation\":{\"itemIds\":[181],\"treatmentCategory\":\"skin\",\"bannerText\":\"Limited-time offer: Get your first box FREE* when you subscribe + holographic spot patches! Just pay $5.45 S&H\",\"discountDisplayAmount\":1400,\"freeTrialBannerText\":\"Limited-time offer: Get your first box FREE* when you subscribe + holographic spot patches! Just pay $5.45 S&H.\",\"imageUrl\":\"https://images.ctfassets.net/8pzh4g8cs30t/3YnoyTlQSjlZJM58ft7SD2/f9bbb584d04cc4bd6fabbf43b70379d9/GWP_Banner_Promo_ESP.jpg\"},\"reason\":null},\"event_id\":9,\"library\":\"amplitude-ts/2.3.7\",\"user_agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\"},{\"user_id\":\"\",\"device_id\":\"0b081cee-6d31-4628-a19a-063aa9684b1e\",\"session_id\":1756796712553,\"time\":1756796712894,\"platform\":\"Web\",\"language\":\"en-US\",\"ip\":\"$remote\",\"insert_id\":\"a60b5a83-6708-4b7b-a6e0-2383e170e46a\",\"event_type\":\"Flag Evaluated\",\"event_properties\":{\"flag\":\"curology-sunscreen-giveaway\",\"variation\":false,\"reason\":null},\"event_id\":10,\"library\":\"amplitude-ts/2.3.7\",\"user_agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\"},{\"user_id\":\"\",\"device_id\":\"0b081cee-6d31-4628-a19a-063aa9684b1e\",\"session_id\":1756796712553,\"time\":1756796712902,\"platform\":\"Web\",\"language\":\"en-US\",\"ip\":\"$remote\",\"insert_id\":\"0da08260-1183-47c0-ae8a-2fcf76db3cf4\",\"event_type\":\"Flag Evaluated\",\"event_properties\":{\"flag\":\"curology-promotions-welcome-offer-chia\",\"variation\":{\"percentageOffActual\":\"72\",\"price\":\"\",\"titleText\":\"Get started with 70% off\",\"altText\":\"That’s just $24.99 today!*\",\"bannerText\":\"Get started with 70% off—that’s just $24.99 today!\",\"code\":\"HAIR72\",\"percentageOff\":\"70\"},\"reason\":null},\"event_id\":11,\"library\":\"amplitude-ts/2.3.7\",\"user_agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\"}]"
+        },
+        {
+          "name": "osano_consentmanager_tattles-cookie",
+          "value": "[]"
+        },
+        {
+          "name": "_uetvid_exp",
+          "value": "Sun, 27 Sep 2026 07:05:13 GMT"
+        },
+        {
+          "name": "topicsLastReferenceTime",
+          "value": "1756796712941"
+        },
+        {
+          "name": "_applovin_pixel_version",
+          "value": "a/1.5.7"
+        },
+        {
+          "name": "osano_consentmanager_tattles-iframe",
+          "value": "[]"
+        },
+        {
+          "name": "__rmid",
+          "value": "5ae60d8c-8614-4f43-b4ed-dc7a69e0b96f:1764572712916"
+        },
+        {
+          "name": "_gcl_ls",
+          "value": "{\"schema\":\"gcl\",\"version\":1,\"gcl_ctr\":{\"value\":{\"value\":0,\"creationTimeMs\":1756796711979},\"expires\":1764572711979}}"
+        },
+        {
+          "name": "_uetsid",
+          "value": "2bc270d087cb11f0b0ce45aeebc35607"
+        },
+        {
+          "name": "_jst-domainid",
+          "value": "d9f65ec3350d4d56902f586d4b3c1094"
+        },
+        {
+          "name": "__rmco",
+          "value": "{\"channelIds\":{\"attr_sid\":\"124579\",\"aff_mid\":\"47975\"},\"scope\":\"\",\"version\":\"2\",\"productConsents\":{\"ranTrkInt\":true,\"ranTrkExt\":true,\"ranAut\":true,\"ranCGE\":true,\"rtbRet\":true,\"rtbPro\":true,\"cadTrk\":true,\"dspTrk\":true},\"execStatus\":1,\"consentSought\":false,\"sourceDomain\":\"curology.com\",\"rmPurposeConsents\":[],\"rmVendorConsents\":[],\"id\":\"90593284-5dc4-4aab-8928-96401be97ee3\",\"scnt\":0,\"maxAge\":1756798512910}"
+        },
+        {
+          "name": "_jst_origin_d9f65ec3350d4d56902f586d4b3c1094",
+          "value": "{\"originalReferringUrl\":\"\"}"
+        },
+        {
+          "name": "lastExternalReferrerTime",
+          "value": "1756796712923"
+        },
+        {
+          "name": "osano_consentmanager_uuid",
+          "value": "8029d7cf-6094-4cf5-9204-205c11dc9f6f"
+        },
+        {
+          "name": "_uetsid_exp",
+          "value": "Wed, 03 Sep 2025 07:05:13 GMT"
+        },
+        {
+          "name": "_uetvid",
+          "value": "2bc2c72087cb11f09b06717b7f8459b8"
+        },
+        {
+          "name": "lastExternalReferrer",
+          "value": "empty"
+        },
+        {
+          "name": "osano_consentmanager_tattles-script",
+          "value": "[]"
+        },
+        {
+          "name": "osano_consentmanager",
+          "value": "7uMTDJ5BhM0Y2VZiX60U6PxyASVJ_V44Rmf3pbHvBu3Tkgy6oKrRtJ9KMXsWMxG4DMXfc-qxs48C28-JRgDEWuD9Tb-mI-8DKzX75eVsbG14nN5hSlUZQKqS8ic_c1WBk2dQxMJkN_-1eT-pCZeeH3f2L_U3_QZmazQmq3QJqj06jzj2cCy4X871iEkq0UeSSlM1fSvAXsYCx1Z2o1CURHauLnNTjJtjzWA9lMcikSv-U9BsDMocuXhibFIhWoopUB_uden5cpj32oxkFR1UVZmbkU7bEB8mcwNnnMiK6VQ9nvc6A0T2ZJF97tPE69Ccd56akd_FP0A="
+        }
+      ]
+    },
+    {
+      "origin": "https://cmp.osano.com",
+      "localStorage": [
+        {
+          "name": "osano_consentmanager_3aef598f-6234-432e-aac1-111ca6dcff30",
+          "value": "7uMTDJ5BhM0Y2VZiX60U6PxyASVJ_V44Rmf3pbHvBu3Tkgy6oKrRtJ9KMXsWMxG4DMXfc-qxs48C28-JRgDEWuD9Tb-mI-8DKzX75eVsbG14nN5hSlUZQKqS8ic_c1WBk2dQxMJkN_-1eT-pCZeeH3f2L_U3_QZmazQmq3QJqj06jzj2cCy4X871iEkq0UeSSlM1fSvAXsYCx1Z2o1CURHauLnNTjJtjzWA9lMcikSv-U9BsDMocuXhibFIhWoopUB_uden5cpj32oxkFR1UVZmbkU7bEB8mcwNnnMiK6VQ9nvc6A0T2ZJF97tPE69Ccd56akd_FP0A="
+        }
+      ]
+    },
+    {
+      "origin": "https://tr.snapchat.com",
+      "localStorage": [
+        {
+          "name": "u_sclid_r",
+          "value": "GxZTfZ6pXjuxtpJR3n78iQwqH_6kFSYvIzSHaA348jO3v_OlhjzmYjFJQ-kTZMon"
+        },
+        {
+          "name": "u_sclid",
+          "value": "GxZTfZ6pXjuxtpJR3n78iQwqH_6kFSYvIzSHaA348jO3v_OlhjzmYjFJQ-kTZMon"
+        }
+      ]
+    }
+  ]
+}
