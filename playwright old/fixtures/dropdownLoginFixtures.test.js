@@ -1,4 +1,4 @@
-import { test, expect } from "./fixtures/loginFixtures";
+import { test, expect } from "./loginFixtures";
 
 test("dropdown loginFixtures test", async ({ login }) => {
   // await page.click("//a[@aria-label='Back to Homepage']");

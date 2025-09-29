@@ -1,5 +1,5 @@
 import { test as base, expect } from "@playwright/test";
-import { loginPagePOM } from "../loginPagePOM";
+import { loginPagePOM } from "./loginPagePOM";
 
 export const test = base.extend({
   login: async ({ page }, use) => {

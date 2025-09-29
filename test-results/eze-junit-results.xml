@@ -1,0 +1,12 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="16.974597999999997">
+<testsuite name="test-2.spec.js" timestamp="2025-09-29T03:55:37.098Z" hostname="" tests="1" failures="0" skipped="0" time="11.466" errors="0">
+<testcase name="sample test" classname="test-2.spec.js" time="11.466">
+<system-out>
+<![CDATA[🧴 Found 0 products:
+
+[[ATTACHMENT|test-2-sample-test\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>
